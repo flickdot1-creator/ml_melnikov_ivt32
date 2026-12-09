@@ -1,4 +1,4 @@
-"""Прогоняет predict.py во всех режимах и сохраняет результаты для отчёта (model/test_metrics.json, model/demo.json)."""
+"""Прогоняет predict.py во всех режимах и сохраняет результаты (model/test_metrics.json, model/demo.json)."""
 import json
 import os
 from pathlib import Path
