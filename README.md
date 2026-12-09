@@ -16,7 +16,6 @@
 
 ```powershell
 .venv\Scripts\python.exe lab3\lab3.py        # пересчитать эксперименты и графики
-.venv\Scripts\python.exe lab3\report.py      # пересобрать отчёт docx
 ```
 
 ЛР6:
@@ -29,4 +28,4 @@ cd lab6
 ..\.venv\Scripts\python.exe predict.py --image путь\к\фото.jpg --show
 ```
 
-Зависимости: numpy, pandas, matplotlib, scikit-learn, tensorflow (Keras 3), python-docx, nbformat/nbconvert.
+Зависимости: numpy, pandas, matplotlib, scikit-learn, tensorflow (Keras 3), jupyter.
