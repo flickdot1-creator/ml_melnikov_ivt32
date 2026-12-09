@@ -1,0 +1,151 @@
+title,label,cluster
+The cascade auction – a mechanism for deterring collusion in auctions,Multiagent Systems,4
+Basis Adaptation for Sparse Nonlinear Reinforcement Learning,Machine Learning,1
+Optimal Coalition Structures in Cooperative Graph Games,Multiagent Systems,4
+External Memory Best-First Search for Multiple Sequence Alignment,Heuristic Search and Optimization,6
+Posted Prices Exchange for Display Advertising Contracts,Multiagent Systems,4
+Gradient Networks for Shape-Based Object Instance Detection,Robotics,0
+Unified Constraint Propagation on Multi-View Data,Machine Learning,0
+Progression of Decomposed Situation Calculus Theories,Knowledge Representation and Reasoning,3
+How to Cut a Cake Before the Party Ends,Multiagent Systems,9
+Reciprocal Hash Tables for Nearest Neighbor Search,Heuristic Search and Optimization,6
+Automated Workflow Synthesis,Multiagent Systems,4
+Video Saliency Detection via Dynamic Consistent Spatio-Temporal Attention Modelling,Multidisciplinary Topics,10
+Symmetry-Aware Marginal Density Estimation,Machine Learning,11
+Improving WalkSAT for Random $k$-Satisfiability Problem with $k>3$,Constraints and Satisfiability,2
+A Generalized Student-t Based Approach to Mixed-Type Anomaly Detection,Machine Learning,0
+Causal Transportability with Limited Experiments,Knowledge Representation and Reasoning,7
+Rank Aggregation via Low-rank and Structured-sparse Decomposition,Machine Learning,0
+Computational Aspects of Nearly Single-Peaked Electorates,Multiagent Systems,9
+On the Value of using Group Discounts under Price Competition,Multiagent Systems,4
+Bundling Attacks in Judgment Aggregation,Multiagent Systems,9
+Bounding the Cost of Stability in Games over Interaction Networks,Multiagent Systems,4
+Formalizing Hierarchical Clustering as Integer Linear Programming,Constraints and Satisfiability,0
+Clustering with Complex Constraints - Algorithms and Applications,Machine Learning,0
+GiSS: Combining Gibbs Sampling and SampleSearch for Inference in Mixed Probabilistic and Deterministic Graphical Models,Reasoning under Uncertainty,11
+An Agent Design for Repeated Negotiation and Information Revelation with People,Multiagent Systems,4
+A Maximum K-Min Approach for Classification,Machine Learning,0
+RockIt: Exploiting Parallelism and Symmetry for MAP Inference in Statistical Relational Models,Constraints and Satisfiability,11
+Multi-Armed Bandit with Budget Constraint and Variable Costs,Machine Learning,0
+Abstract Preference Frameworks — a Unifying Perspective on Separability and Strong Equivalence,Knowledge Representation and Reasoning,3
+Equilibria of Online Scheduling Algorithms,Multiagent Systems,4
+A Robust Bidirectional Search Using Heuristic Improvement,Heuristic Search and Optimization,6
+Bribery in Voting With Soft Constraints,Knowledge Representation and Reasoning,9
+Sparse Multi-task Learning for Detecting Influential Nodes in an Implicit Diffusion Network,Machine Learning,0
+Vesselness Features and the Inverse Compositional AAM for Robust Face Recognition using Thermal IR,Applications,0
+"Reasoning about Conditional Independence under Uncertainty: Axioms, Algorithms and Levesque's Situations to the Rescue",Knowledge Representation and Reasoning,3
+m-Transportability: Transportability of Causal Effects from Multiple Environments,Knowledge Representation and Reasoning,7
+Lazy Gaussian Process Committee for Real-Time Online Regression,Machine Learning,0
+Social Rankings in Human-Computer Committees,Applications,4
+Data-Parallel Computing Meets STRIPS,Heuristic Search and Optimization,3
+Interdependent Multi-Issue Negotiation for Energy Exchange in Remote Communities,Multiagent Systems,4
+Unsupervised Cluster Matching via Probabilistic Latent Variable Models,Machine Learning,0
+Projected Group Sparse Coding for Image Classification,Machine Learning,0
+Deep Manifold Learning,Machine Learning,0
+Improved Optimal Search Heuristics with Manifold Learning,Heuristic Search and Optimization,6
+Robust Discrete Matrix Completion,Knowledge-Based Systems,0
+Spectral Rotation vs K-means in Spectral Clustering,Machine Learning,0
+Guiding Scientific Discovery with Explanations,Machine Learning,0
+Improving the Performance of Consistency Algorithms by Localizing and Bolstering Propagation in a Tree Decomposition,Constraints and Satisfiability,2
+Domain-specific Heuristics in Answer Set Programming,Constraints and Satisfiability,5
+Dynamic Social Choice: Foundations and Algorithms,Multiagent Systems,9
+Information Sharing Under Costly Communication in Joint Exploration,Multiagent Systems,1
+Smart Multi-task Bregman Clustering and Multi-task Kernel Clustering,Heuristic Search and Optimization,1
+Cost-Optimal Planning by Self-Interested Agents,Heuristic Search and Optimization,4
+Simple Temporal Problems with Taboo Regions,Constraints and Satisfiability,10
+A Cyclic Weighted Median Method for L1 Low-Rank Matrix Factorization with Missing Entries,Machine Learning,0
+How Bad is Selfish Voting?,Multiagent Systems,9
+Incremental Learning Framework for Indoor Scene Recognition,Robotics,0
+A Topic-Based Coherence Model for Statistical Machine Translation,Natural Language Processing,8
+Qualitative Planning under Partial Observability in Multi-Agent Domains,Multiagent Systems,1
+Multi-agent Knowledge and Belief Change in the Situation Calculus,Knowledge Representation and Reasoning,3
+From Interest to Function: Location Estimation in Social Media,Machine Learning,0
+Integrating Programing by Example and Natural Language Programing,Multidisciplinary Topics,8
+Filtering with Logic Programs and its Application to General Game Playing,Knowledge Representation and Reasoning,5
+Supervised Nonnegative Tensor Factorization with Maximum-Margin Constraints,Machine Learning,0
+The Automated Acquisition of Suggestions from Tweets,Natural Language Processing,0
+Supervised Coupled Dictionary Learning with Group Structures for Multi-modal Retrieval,Machine Learning,0
+When is Brute-Force Avoidable for CSP?,Constraints and Satisfiability,2
+Efficient evolutionary dynamics with extensive-form games,Multiagent Systems,4
+A Framework for Aggregating Influenced CP-nets and its Resistance to Bribery,Knowledge Representation and Reasoning,9
+"On Power law kernels, corresponding Reproducing Kernel Hilbert Space and applications",Machine Learning,0
+"Search More, Disclose Less",Multiagent Systems,1
+Red-Black Relaxed Plan Heuristics,Heuristic Search and Optimization,6
+Vector-valued Multi-view Semi-supervised Learning for Multi-label Image Classification,Machine Learning,0
+Temporal Milestones in HTNs,Constraints and Satisfiability,10
+Liberal Safety for Answer Set Programs with External Sources,Knowledge Representation and Reasoning,5
+Enforcing Meter in Finite-Length Markov Sequences,Constraints and Satisfiability,2
+A Robust Bayesian Truth Serum for Non-binary Signals,Multiagent Systems,4
+Answering Counting Aggregate Queries over Ontologies of DL-Lite Family,Knowledge-Based Systems,3
+An Extended GHKM Algorithm for Inducing Lambda-SCFG,Natural Language Processing,8
+On the Social Welfare of Mechanisms for Repeated Batch Matching,Multiagent Systems,4
+Multi-Label Learning with PRO Loss,Machine Learning,0
+Backdoors to Normality for Disjunctive Logic Programs,Knowledge Representation and Reasoning,5
+A First-Order Formalization of Commitments and Goals,Multiagent Systems,1
+A Morphogenetically Assisted Design Variation Tool,Constraints and Satisfiability,2
+Towards Cohesive Anomalies Mining,Machine Learning,0
+Boosting Lifted Likelihood Maximization for MAP Inference by Virtual Evidence,Reasoning under Uncertainty,11
+Automating Collusion Detection in Sequential Games,Multiagent Systems,1
+Instructor Rating Markets,Machine Learning,4
+Extending STR to a Higher-Order Consistency,Constraints and Satisfiability,2
+SMILe: Shuffled Multiple-Instance Learning,Machine Learning,0
+Joint inference of extraction and labelling via graph propagation for dictionary construction,Natural Language Processing,8
+Large-Scale Hierarchical Classification via Stochastic Perceptron,Machine Learning,0
+Dynamic Minimization of Sentential Decision Diagrams,Knowledge Representation and Reasoning,5
+Salient Object Detection via Low-Rank and Structured Sparse Matrix Decomposition,Multidisciplinary Topics,0
+Teaching Classification Boundaries to Humans,Machine Learning,0
+Fast Equilibrium Computation for Infinitely Repeated Games,Multiagent Systems,4
+Composition Games for Distributed Systems: the EU Grant games,Multiagent Systems,4
+"Ranking Scientific Articles by Exploiting Citations, Authors, Journals and Time Information",Machine Learning,0
+Optimizing Objective Function Parameters for Strength in Computer Game-Playing,Heuristic Search and Optimization,5
+Mixed Heuristic Local Search for Protein Structure Prediction,Constraints and Satisfiability,6
+HC-Search: Learning Heuristics and Cost Functions for Structured Prediction,Machine Learning,0
+Walking on Minimax Paths for k-NN Search,Machine Learning,6
+A Concave Conjugate Approach for Nonconvex Penalized Regression with the MCP Penalty,Heuristic Search and Optimization,6
+Convex Subspace Representation Learning from Multi-view Data,Machine Learning,0
+Time-dependent Trajectory Regression on Road Networks via Multi-Task Learning,Machine Learning,1
+Parameterized Complexity Results for Case-Based Planning,Knowledge Representation and Reasoning,3
+Structured Kernel-Based Reinforcement Learning,Machine Learning,1
+A Kernel Density Estimate-based approach to Component Goodness Modeling,Knowledge Representation and Reasoning,3
+Timelines with Uncontrollability,"Reasoning about Plans, Processes, and Actions",10
+A Tensor-Variate Gaussian Process for Classification of Multidimensional Structured Data,Machine Learning,0
+Discovering hierarchical structure for sources and entities,Machine Learning,0
+Uncorrelated Lasso,Machine Learning,0
+Radial Restraint: A Semantically Clean Approach to Bounded Rationality for Logic Programs,Heuristic Search and Optimization,5
+Partial MUS Enumeration,Constraints and Satisfiability,2
+Joint Object and Pose Recognition using Homeomorphic Manifold Analysis,Machine Learning,0
+A Hierarchical Aspect-Sentiment Model for Online Reviews,Machine Learning,0
+Multi-Cycle Query Caching in Agent Programming,Multiagent Systems,1
+Pruning for Monte Carlo Distributed Reinforcement Learning in Decentralized POMDPs,Machine Learning,1
+Complexity of Inferences in Polytree-shaped Semi-Qualitative Probabilistic Networks,Knowledge Representation and Reasoning,11
+Generating Natural-Language Video Descriptions Using Text-Mined Knowledge,Machine Learning,8
+Assumption-Based Planning: Generating plans and explanations under incomplete knowledge,Knowledge Representation and Reasoning,3
+Analyzing the effectiveness of adversary modeling in security games,Multiagent Systems,4
+Hypothesis Exploration for Malware Detection using Planning,Knowledge Representation and Reasoning,3
+Algorithms for strong Nash equilibrium with more than two agents,Multiagent Systems,4
+Decoupling the Multiagent Disjunctive Temporal Problem,Multiagent Systems,10
+Online Lazy Updates for Portfolio Selection with Transaction Costs,Heuristic Search and Optimization,0
+Teamwork with Limited Knowledge of Teammates,Machine Learning,1
+Greedy or Not?   Local search move selection for MAXSAT,Constraints and Satisfiability,2
+Learning Integrated Symbolic and Continuous Action Models for Continuous Domains,Knowledge Representation and Reasoning,1
+Truncated LPA* : Faster Replanning by Exploiting Suboptimality,Heuristic Search and Optimization,6
+Effective Bilingual Constraints for Semi-supervised Learning of Named Entity Recognizers,Natural Language Processing,8
+A General Formal Framework for Pathfinding Problems with Multiple Agents using Answer Set Programming,Knowledge Representation and Reasoning,5
+Multiagent Learning with a Noisy Global Reward Signal,Machine Learning,1
+Modelling and Control of Mixed Observability Multiagent Systems,Machine Learning,1
+Resolution and Parallelizability: Barriers to the Efficient Parallelization of SAT Solvers,Constraints and Satisfiability,2
+Ties Matter: Complexity of Manipulation when Tie-breaking with a Random Vote,Multiagent Systems,9
+Solving security games on graphs via marginal probabilities,Heuristic Search and Optimization,4
+Sample Complexity and Performance Bounds for Non-parametric Approximate Linear Programming,Machine Learning,1
+PAC Optimal Exploration in Continuous Space Markov Decision Processes,Machine Learning,1
+A Fast Pairwise Heuristic for Planning under Uncertainty,"Reasoning about Plans, Processes, and Actions",1
+Sensitivity of diffusion dynamics to network uncertainty,Multiagent Systems,0
+Automatic Identification of Conceptual Metaphors With Limited Knowledge,Machine Learning,8
+Model-Lite Case-Based Planning,Machine Learning,3
+Scalable Lifelong Learning with Active Task Selection,Machine Learning,1
+Continuous Conditional Random Fields for Efficient Regression in Large Fully Connected Graphs,Machine Learning,0
+Probabilistic Sense Sentiment Similarity through Hidden Emotions,Natural Language Processing,8
+Strategic Behavior when Allocating Indivisible Goods Sequentially,Multiagent Systems,4
+A Pattern Matching Based Graphical Model for Question Subjectivity Prediction,Natural Language Processing,8
+Grounding Natural Language References to Unvisited and Hypothetical Location,Natural Language Processing,8
+Story Generation with Crowdsourced Plot Graphs,Knowledge-Based Systems,3
