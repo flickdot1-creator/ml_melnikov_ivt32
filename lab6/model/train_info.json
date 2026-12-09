@@ -1,0 +1,7 @@
+{
+  "epochs_run": 30,
+  "best_epoch": 28,
+  "best_val_accuracy": 0.8267999887466431,
+  "train_accuracy_at_best": 0.8089555501937866,
+  "params": 306154
+}

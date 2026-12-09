@@ -1,0 +1,7 @@
+{
+  "dir_correct": 23,
+  "dir_total": 30,
+  "image": "samples/ship/02021.png",
+  "pred": "ship",
+  "prob": 0.9888078570365906
+}
